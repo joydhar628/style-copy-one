@@ -1,1 +1,105 @@
-enter json
+{
+  "preset_name": "Style Copy One - Untitled Fusion",
+  "preset_version": "2.0.0",
+  "sources": [
+    {
+      "source_id": "REF_01",
+      "url": null,
+      "platform": null,
+      "title": null,
+      "duration_seconds": null,
+      "aspect_ratio": null,
+      "resolution": null,
+      "inspection_coverage": "unknown",
+      "sampling_method": null,
+      "audio_access": "unknown",
+      "notes": []
+    }
+  ],
+  "reference_style": {
+    "creative_identity": null,
+    "mood": [],
+    "composition": {},
+    "typography": {},
+    "motion": {
+      "entrance": [],
+      "emphasis": [],
+      "exit": [],
+      "easing": null
+    },
+    "transitions": [],
+    "color_grade": {},
+    "effects": [],
+    "editing_rhythm": {},
+    "audio": {},
+    "narrative_structure": {},
+    "timeline": []
+  },
+  "comparison": {
+    "dimensions": [],
+    "shared_traits": [],
+    "distinctive_traits": [],
+    "conflicts": [],
+    "complementary_traits": [],
+    "lead_reference_by_dimension": {},
+    "confidence_notes": []
+  },
+  "fusion": {
+    "fusion_name": null,
+    "creative_intent": null,
+    "reference_roles": [],
+    "contribution_weights": [],
+    "unified_style_dna": [],
+    "conflict_resolutions": [],
+    "borrow_as_technique": [],
+    "reinterpret": [],
+    "exclude": [],
+    "notes": []
+  },
+  "brand_overrides": {
+    "brand_name": "YOUR_BRAND",
+    "logo_asset": "YOUR_LOGO_FILE",
+    "primary_color": "#000000",
+    "secondary_color": "#FFFFFF",
+    "accent_color": "#FFCC00",
+    "background_color": "#101010",
+    "text_color": "#FFFFFF",
+    "font_heading": "YOUR_HEADING_FONT",
+    "font_body": "YOUR_BODY_FONT",
+    "product_or_subject": "YOUR_PRODUCT",
+    "audience": "YOUR_TARGET_AUDIENCE",
+    "voice_language": "English",
+    "voice_tone": "confident and clear",
+    "cta_text": "YOUR_CALL_TO_ACTION"
+  },
+  "content_variables": {
+    "topic": null,
+    "key_message": null,
+    "proof_points": [],
+    "offer": null,
+    "disclaimer": null
+  },
+  "production": {
+    "target_platform": "vertical_short_form",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "frame_rate": "match_source_or_project",
+    "safe_margins": "keep essential text clear of platform UI",
+    "timeline": [],
+    "export_notes": [],
+    "target_editor_or_generator": null
+  },
+  "confidence": {
+    "high": [],
+    "medium": [],
+    "low": [],
+    "unknown": []
+  },
+  "adaptation_rules": [
+    "Preserve transferable motion, composition, pacing, and hierarchy principles.",
+    "Replace reference branding, logos, copy, footage, and proprietary assets with original assets.",
+    "Keep reference_style separate from brand_overrides and content_variables.",
+    "Use scene-specific pacing where references conflict; do not force a single average.",
+    "Keep critical typography and logos editable in post when generative text is unreliable."
+  ]
+}
